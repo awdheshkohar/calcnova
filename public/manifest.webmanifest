@@ -1,0 +1,22 @@
+{
+  "name": "CalcNova — Free Online Calculators",
+  "short_name": "CalcNova",
+  "description": "Fast, private calculators for finance, math, health, dates, conversions and developer work. Runs entirely in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f7fb",
+  "theme_color": "#3862f5",
+  "categories": ["utilities", "productivity", "education", "finance"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "All calculators", "url": "/calculators" },
+    { "name": "EMI calculator", "url": "/calculator/emi-calculator" },
+    { "name": "BMI calculator", "url": "/calculator/bmi-calculator" }
+  ]
+}

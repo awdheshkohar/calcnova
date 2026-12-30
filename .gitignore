@@ -1,0 +1,35 @@
+node_modules
+dist
+.tmp
+test-results
+playwright-report
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Temporary files
+.tmp/
+*.log
+npm-debug.log*
+
+# Security backups
+*.security-backup
+*.backup
+
+# Build and test output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Local editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /favorites
+
+Sitemap: https://calcnova.app/sitemap.xml
